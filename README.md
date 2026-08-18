@@ -1,5 +1,16 @@
 # jitendex-hoshi
 
+> **Superseded by [bee-san/hoshi-dictionaries](https://github.com/bee-san/hoshi-dictionaries).**
+>
+> That repository publishes Jitendex alongside JMdict, JMnedict, KANJIDIC2 and Wiktionary,
+> from one monthly workflow. New Jitendex builds land there:
+> [`jitendex.hoshi.zst`](https://github.com/bee-san/hoshi-dictionaries/releases/latest/download/jitendex.hoshi.zst).
+>
+> This repository is archived. Its existing release stays up and its download URLs keep
+> working, so nothing pinned to them breaks. One difference worth knowing: this repository
+> published both `jitendex.hoshi` and `jitendex.hoshi.zst`, while hoshi-dictionaries publishes
+> the compressed form only.
+
 [Jitendex](https://jitendex.org) packaged as a single-file
 [`.hoshi`](https://github.com/Manhhao/hoshidicts/blob/main/docs/hoshi-container-v1.md)
 container, rebuilt monthly from the upstream release.
